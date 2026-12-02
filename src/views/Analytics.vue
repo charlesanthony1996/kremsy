@@ -1,6 +1,6 @@
 <template>
     <v-container fluid>
-
+hello
         <v-row>
             <v-col>
                 <h1 class="text-h4 font-weight-bold">Analytics</h1>
