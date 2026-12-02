@@ -1,6 +1,5 @@
 <template>
     <v-container fluid>
-hello
         <v-row>
             <v-col>
                 <h1 class="text-h4 font-weight-bold">Analytics</h1>
@@ -15,7 +14,7 @@ hello
                     <div class="text-h5">{{ metrics ? metrics.accuracy.toFixed(3) : 'Loading...' }}</div>
                     <!-- <div class="text-green">+12%</div> -->
                      <div :class="change !== null && change == 0 ? 'text-green' : 'text-red'">
-                        {{ change !== null ? `${change >= 0 ? '+' : ''}${change.toFixed(2)}%` : '...' }}
+                        {{ change !== null ? `${change >= 0 ? '+' : ''}${change}%` : '...' }}
                      </div>
                 </v-card>
             </v-col>

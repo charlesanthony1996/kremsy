@@ -1,5 +1,5 @@
 <template>
-
+    <p>Messages</p>
 </template>
 
 <script lang="ts">
